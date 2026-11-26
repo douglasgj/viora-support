@@ -1,3 +1,3 @@
-# Viora Stream Player Support
+# Viora Studio Support
 
-Official support and privacy pages for Viora Stream Player.
+Official support, privacy, and open-content rights pages for Viora Studio.
